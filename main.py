@@ -47,6 +47,7 @@ def main():
     line = validate(ENTRY)
     path = write_entry(line)
     print("Wrote %d characters to %s" % (len(line), path))
+    print(line)
 
 
 if __name__ == "__main__":
